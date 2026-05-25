@@ -1,3 +1,5 @@
+# Aviso Importante de Felipenor / infelizmente muitas funções estão bugadas ou não funcionam direito enquanto eu Felipenor trabalho em uma correção não usem, usem apenas para deletar arquivos pois é a unica coisa que está funcionando corretamente sem erros
+
 # DesktopFlow
 
 DesktopFlow e um script para Windows feito para limpar, organizar, mover, apagar e fazer backup da Area de Trabalho com uma interface grafica simples.
